@@ -1,29 +1,38 @@
 # Object-Oriented Programming Workbook (PF101)
 
-VB.NET Windows Forms learning workbook for PF101, by Mark Ryan O. Songalia (SBIT-2E).
+VB.NET Windows Forms coursework project by Mark Ryan O. Songalia (SBIT-2E).
 
-> **Upload status:** The standalone SQL database script and documentation have been published. The V2 workbook source is being transferred separately. Until all source files are present, this is not a runnable checkout.
+## Repository contents
+This repository currently contains the **original VB.NET workbook source baseline**, transferred from `gyryan/OOP-WORKBOOK-FINAL`, together with the new documentation and a standalone sample MySQL database. It has **not yet been updated to the separate Layout Fixed V2 ZIP** that includes the redesigned dashboard, portrait, collapsible sidebar and progress improvements.
 
-## Features in the uploaded Layout Fixed V2 archive
-- Dark navy homepage with profile portrait and collapsible lesson sidebar.
-- Lesson navigation, introductions, examples and practice forms.
-- Local progress tracking.
-- Priests and Devils river-crossing game.
+### Included
+- `OOP WORKBOOK FINAL.sln` — Visual Studio solution
+- `OOP WORKBOOK FINAL/` — VB.NET forms, practice exercises and original game assets
+- `database/oop_workbook.sql` — MySQL/MariaDB people sample database
+- `docs/SETUP_AND_TROUBLESHOOTING.md` — installation and troubleshooting instructions
 
 ## Requirements
-- Windows and Visual Studio 2022 (.NET desktop development workload)
+- Windows 10/11
+- Visual Studio 2022 with .NET desktop development workload
 - .NET Framework 4.7.2 targeting pack
-- XAMPP MySQL/MariaDB only for the separate SQL exercise
+- XAMPP (optional for the standalone SQL example)
 
-## How to run when source transfer completes
-1. Open `OOP WORKBOOK FINAL.sln` in Visual Studio.
-2. Rebuild the solution and resolve any compiler errors.
-3. Run with F5.
+## Run the workbook
+1. Clone or download this repository.
+2. Open `OOP WORKBOOK FINAL.sln` in Visual Studio.
+3. Verify that `OOP WORKBOOK FINAL.vbproj` is loaded.
+4. Use **Build → Rebuild Solution**.
+5. Press **F5** after a successful build.
 
-## XAMPP SQL database
-Start MySQL in XAMPP, open `http://localhost/phpmyadmin`, and import [database/oop_workbook.sql](database/oop_workbook.sql). It creates `oop_workbook.people` with fictional records.
+## Optional SQL sample
+1. Start MySQL from XAMPP.
+2. Open `http://localhost/phpmyadmin`.
+3. Import [database/oop_workbook.sql](database/oop_workbook.sql).
+4. Browse `oop_workbook.people` (fictional records).
 
-**Version note:** This repository is intended for the **Layout Fixed V2** project. The SQL script is a separate teaching example. V2 does not contain the subsequent XAMPP-connected CRUD UI or the later MDI revisions.
+**The repository's current baseline app does not connect to this SQL database.** MySQL CRUD UI and MDI changes were in later local revisions and are not published here.
 
 ## Status
-The workbook has not been independently compiled or run on Windows in this environment. Lessons 10–15 contain supplementary material pending verification against instructor slides. No license has been granted.
+The source has not been independently compiled or run in a Windows test environment. The newer V2 archive and subsequent MDI/MySQL versions remain separate from this repository at present.
+
+No open-source license has been granted.
